@@ -601,7 +601,7 @@ For issues, questions, or suggestions:
 
 1. **GitHub Issues**: [Report a bug](https://github.com/riazinfinity/QuickCart-Nexus/issues)
 2. **Documentation**: Check the [wiki](https://github.com/riazinfinity/QuickCart-Nexus/wiki)
-3. **Email**: [Contact the developer](mailto:riaz@quickcart.com)
+3. **Email**: mdriaz.cse.stamford@gmail.com
 
 ---
 
